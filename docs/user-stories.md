@@ -10,7 +10,11 @@ User story menggambarkan kebutuhan sistem dari sudut pandang pengguna.
 
 Sebagai kasir, saya ingin masuk ke sistem agar dapat mengakses fitur kasir.
 
-\*\*Referensi Issue:\*\* #1
+
+
+\*\*Referensi Issue:\*\* #1  
+
+\*\*Prioritas:\*\* Tinggi
 
 
 
@@ -18,7 +22,11 @@ Sebagai kasir, saya ingin masuk ke sistem agar dapat mengakses fitur kasir.
 
 Sebagai kasir, saya ingin melihat daftar menu agar dapat mengetahui makanan dan minuman yang tersedia.
 
-\*\*Referensi Issue:\*\* #2
+
+
+\*\*Referensi Issue:\*\* #2  
+
+\*\*Prioritas:\*\* Tinggi
 
 
 
@@ -26,7 +34,11 @@ Sebagai kasir, saya ingin melihat daftar menu agar dapat mengetahui makanan dan 
 
 Sebagai pengguna, saya ingin mencari menu berdasarkan nama agar lebih mudah menemukan makanan atau minuman.
 
-\*\*Referensi Issue:\*\* #3
+
+
+\*\*Referensi Issue:\*\* #3  
+
+\*\*Prioritas:\*\* Sedang
 
 
 
@@ -34,7 +46,11 @@ Sebagai pengguna, saya ingin mencari menu berdasarkan nama agar lebih mudah mene
 
 Sebagai kasir, saya ingin mencatat transaksi agar setiap pembelian tersimpan di sistem.
 
-\*\*Referensi Issue:\*\* #5
+
+
+\*\*Referensi Issue:\*\* #5  
+
+\*\*Prioritas:\*\* Tinggi
 
 
 
@@ -42,7 +58,11 @@ Sebagai kasir, saya ingin mencatat transaksi agar setiap pembelian tersimpan di 
 
 Sebagai mahasiswa, saya ingin membuat preorder agar dapat memesan makanan sebelum datang ke kantin.
 
-\*\*Referensi Issue:\*\* #9
+
+
+\*\*Referensi Issue:\*\* #9  
+
+\*\*Prioritas:\*\* Tinggi
 
 
 
@@ -50,7 +70,11 @@ Sebagai mahasiswa, saya ingin membuat preorder agar dapat memesan makanan sebelu
 
 Sebagai mahasiswa, saya ingin melihat status pesanan agar mengetahui perkembangan pesanan saya.
 
-\*\*Referensi Issue:\*\* #11
+
+
+\*\*Referensi Issue:\*\* #11  
+
+\*\*Prioritas:\*\* Tinggi
 
 
 
@@ -58,7 +82,11 @@ Sebagai mahasiswa, saya ingin melihat status pesanan agar mengetahui perkembanga
 
 Sebagai pemilik stan, saya ingin memperbarui stok agar ketersediaan menu selalu sesuai.
 
-\*\*Referensi Issue:\*\* #14
+
+
+\*\*Referensi Issue:\*\* #14  
+
+\*\*Prioritas:\*\* Sedang
 
 
 
@@ -66,5 +94,9 @@ Sebagai pemilik stan, saya ingin memperbarui stok agar ketersediaan menu selalu 
 
 Sebagai pengelola, saya ingin melihat laporan penjualan harian agar dapat memantau hasil penjualan.
 
-\*\*Referensi Issue:\*\* #16
+
+
+\*\*Referensi Issue:\*\* #16  
+
+\*\*Prioritas:\*\* Sedang
 
