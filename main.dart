@@ -6,21 +6,23 @@ import 'screens/cashier_screen.dart';
 import 'screens/report_screen.dart';
 
 void main() {
-  runApp(const WarungBuSriApp());
+  runApp(const KasirApp());
 }
 
-class WarungBuSriApp extends StatelessWidget {
-  const WarungBuSriApp({super.key});
+class KasirApp extends StatelessWidget {
+  const KasirApp({super.key});
 
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'Kasir Warung Bu Sri',
+      title: 'Aplikasi Kasir Warung Bu Sri',
       debugShowCheckedModeBanner: false,
       theme: ThemeData(
-        colorScheme: ColorScheme.fromSeed(seedColor: const Color(0xFF2563EB)),
+        colorScheme: ColorScheme.fromSeed(
+          seedColor: const Color(0xFF0D9488),
+        ),
         useMaterial3: true,
-        scaffoldBackgroundColor: const Color(0xFFF4F7FB),
+        scaffoldBackgroundColor: const Color(0xFFF8FAFC),
       ),
       home: const MainScreen(),
     );
@@ -35,7 +37,7 @@ class MainScreen extends StatefulWidget {
 }
 
 class _MainScreenState extends State<MainScreen> {
-  int selectedIndex = 0;
+  int currentPage = 0;
 
   final List<Widget> pages = const [
     HomeScreen(),
@@ -47,33 +49,38 @@ class _MainScreenState extends State<MainScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      body: IndexedStack(index: selectedIndex, children: pages),
+      body: IndexedStack(
+        index: currentPage,
+        children: pages,
+      ),
       bottomNavigationBar: NavigationBar(
-        selectedIndex: selectedIndex,
+        backgroundColor: Colors.white,
+        elevation: 2,
+        selectedIndex: currentPage,
         onDestinationSelected: (index) {
           setState(() {
-            selectedIndex = index;
+            currentPage = index;
           });
         },
         destinations: const [
           NavigationDestination(
-            icon: Icon(Icons.dashboard_outlined),
-            selectedIcon: Icon(Icons.dashboard),
-            label: 'Dashboard',
+            icon: Icon(Icons.home_outlined),
+            selectedIcon: Icon(Icons.home),
+            label: 'Beranda',
           ),
           NavigationDestination(
-            icon: Icon(Icons.inventory_2_outlined),
-            selectedIcon: Icon(Icons.inventory_2),
+            icon: Icon(Icons.inventory_outlined),
+            selectedIcon: Icon(Icons.inventory),
             label: 'Produk',
           ),
           NavigationDestination(
-            icon: Icon(Icons.point_of_sale_outlined),
-            selectedIcon: Icon(Icons.point_of_sale),
-            label: 'Kasir',
+            icon: Icon(Icons.shopping_cart_outlined),
+            selectedIcon: Icon(Icons.shopping_cart),
+            label: 'Transaksi',
           ),
           NavigationDestination(
-            icon: Icon(Icons.bar_chart_outlined),
-            selectedIcon: Icon(Icons.bar_chart),
+            icon: Icon(Icons.analytics_outlined),
+            selectedIcon: Icon(Icons.analytics),
             label: 'Laporan',
           ),
         ],
