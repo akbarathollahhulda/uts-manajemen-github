@@ -1,47 +1,36 @@
+# \## Panduan Penggunaan Repositori
 
-# KantinKita
+# 
 
-## 1. Tujuan Proyek
-KantinKita merupakan sistem berbasis digital yang dirancang untuk membantu proses pemesanan makanan, pencatatan transaksi, pengelolaan stok, dan pemantauan penjualan di lingkungan kantin.
+# Repositori ini digunakan untuk mendokumentasikan perencanaan proyek KantinKita.
 
-## 2. Masalah Pengguna
-Proses transaksi kantin yang masih dilakukan secara manual dapat menyebabkan antrean, kesalahan pencatatan pesanan, kesulitan memantau status pesanan, serta keterbatasan dalam membuat laporan penjualan.
+# 
 
-KantinKita dikembangkan untuk membantu mengatasi permasalahan tersebut melalui sistem yang terintegrasi.
+# \### Cara Menggunakan
 
-## 3. Ruang Lingkup Proyek
-Fitur yang direncanakan:
-- Kasir dapat masuk ke sistem.
-- Kasir dapat melihat daftar menu dan mencatat transaksi.
-- Mahasiswa dapat melakukan preorder makanan.
-- Mahasiswa dapat melihat status pesanan.
-- Pemilik stan dapat mengelola menu dan stok.
-- Pengelola dapat melihat laporan penjualan.
+# 1\. Buka repositori GitHub KantinKita.
 
-## 4. Daftar Berkas Repositori
-- README.md: Dokumentasi utama proyek.
-- docs/: Folder dokumentasi proyek.
-- docs/visi-produk.md: Visi dan pengguna sasaran.
-- docs/ruang-lingkup.md: Ruang lingkup proyek.
-- docs/pengguna.md: Profil pengguna.
-- docs/kebutuhan-fungsional.md: Kebutuhan fungsional.
-- docs/kebutuhan-nonfungsional.md: Kebutuhan nonfungsional.
-- docs/user-stories.md: Daftar kebutuhan pengguna.
-- docs/acceptance-criteria.md: Kriteria penerimaan fitur.
+# 2\. Baca README untuk memahami tujuan dan ruang lingkup proyek.
 
-## 5. Cara Menggunakan Repositori
-Repositori ini digunakan untuk menyimpan dokumentasi, mencatat kebutuhan proyek melalui GitHub Issues, serta mendokumentasikan perubahan menggunakan Git.
+# 3\. Buka folder `docs` untuk melihat dokumentasi proyek.
 
-Untuk mendapatkan repositori:
-1. Buka halaman repositori GitHub KantinKita.
-2. Klik tombol Code.
-3. Pilih HTTPS dan salin URL.
-4. Jalankan perintah git clone pada terminal.
+# 4\. Baca setiap dokumen sesuai kebutuhan.
 
-## 6. Teknologi dan Pengelolaan
-- GitHub untuk manajemen repositori dan Issue.
-- Git untuk pencatatan perubahan.
-- Markdown untuk dokumentasi proyek.
+# 
 
-## 7. Status Proyek
-Proyek berada pada tahap perencanaan dan dokumentasi kebutuhan untuk rilis pertama.
+# \### Daftar Dokumentasi
+
+# \- `docs/visi-produk.md` – Visi dan target pengguna.
+
+# \- `docs/ruang-lingkup.md` – Fitur yang termasuk dan tidak termasuk dalam proyek.
+
+# \- `docs/pengguna.md` – Profil pengguna.
+
+# \- `docs/kebutuhan-fungsional.md` – Kebutuhan fungsional sistem.
+
+# \- `docs/kebutuhan-nonfungsional.md` – Kebutuhan nonfungsional sistem.
+
+# \- `docs/user-stories.md` – Daftar user story.
+
+# \- `docs/acceptance-criteria.md` – Kriteria penerimaan fitur.
+
